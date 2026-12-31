@@ -5,10 +5,10 @@ A contemporary boutique wellness sanctuary website for **Jyotika Spa**, located 
 ## Business Details
 
 - **Business Name:** Jyotika Spa
-- **Website:** https://jyotika.online/
+- **Website:** https://jyotika.shop/
 - **Mobile Number:** +91 9203824656
 - **WhatsApp:** 919203824656
-- **Email:** concierge@jyotika.online
+- **Email:** concierge@jyotika.shop
 - **Address:** 1st Floor, Ashar Tiara Commercial Complex, Shop No. 14–17, Gandhi Nagar, Thane, Maharashtra 400601, India
 - **Operating Hours:** Monday – Sunday, 10:00 AM – 09:30 PM
 - **Aesthetic:** Contemporary boutique wellness, warm terracotta, calming sand tones, refined typography.

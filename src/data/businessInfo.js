@@ -3,7 +3,7 @@
 
 export const BUSINESS_INFO = {
   name: "Jyotika Spa",
-  website: "https://jyotika.online",
+  website: "https://jyotika.shop",
   tagline: "Where Your Wellbeing Finds Its Balance",
   shortDescription: "Experience contemporary boutique wellness at Jyotika Spa in Thane. Offering restorative full body massages, bespoke couple rituals, and holistic therapy in an unhurried, welcoming haven at Ashar Tiara Commercial Complex.",
   
@@ -34,8 +34,8 @@ export const BUSINESS_INFO = {
     phoneRaw: "9203824656",
     phoneTel: "tel:+919203824656",
     whatsappUrl: "https://wa.me/919203824656",
-    email: "concierge@jyotika.online",
-    emailDisplay: "concierge@jyotika.online",
+    email: "concierge@jyotika.shop",
+    emailDisplay: "concierge@jyotika.shop",
     appointmentNotice: "Appointments can be requested directly via phone, WhatsApp, or our online booking form."
   },
 

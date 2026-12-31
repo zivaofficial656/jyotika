@@ -5,9 +5,9 @@ import { FAQS } from '../data/faqData';
 import { SERVICES } from '../data/servicesData';
 import { initGA, initGTM, trackPageView } from '../utils/analytics';
 
-// Production Canonical Origin (falls back to https://jyotika.online)
+// Production Canonical Origin (falls back to https://jyotika.shop)
 const BASE_URL = (
-  import.meta.env.VITE_SITE_URL || 'https://jyotika.online'
+  import.meta.env.VITE_SITE_URL || 'https://jyotika.shop'
 ).replace(/\/+$/, '');
 
 const OG_IMAGE_URL = `${BASE_URL}/og-image.jpg`;
@@ -242,7 +242,11 @@ export default function SEOManager() {
     }
 
     // 3. Open Graph Tags
-    const ogImage = seo.image || OG_IMAGE_URL;
+    const ogImage = seo.image
+      ? seo.image.startsWith('http') || seo.image.startsWith('data:')
+        ? seo.image
+        : `${BASE_URL}${seo.image.startsWith('/') ? '' : '/'}${seo.image}`
+      : OG_IMAGE_URL;
     setMetaTag('meta[property="og:title"]', 'property', 'og:title', seo.title);
     setMetaTag('meta[property="og:description"]', 'property', 'og:description', seo.description);
     setMetaTag('meta[property="og:url"]', 'property', 'og:url', seo.canonical);

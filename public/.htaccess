@@ -3,13 +3,13 @@
   RewriteEngine On
   RewriteBase /
 
-  # 1. 301 Redirect old domain (jyotikaspa.com / www.jyotikaspa.com) to https://jyotika.online
-  RewriteCond %{HTTP_HOST} ^(?:www\.)?jyotikaspa\.com$ [NC]
-  RewriteRule ^(.*)$ https://jyotika.online/$1 [R=301,L]
+  # 1. 301 Redirect old domains (jyotikaspa.com / jyotika.online) to https://jyotika.shop
+  RewriteCond %{HTTP_HOST} ^(?:www\.)?(?:jyotikaspa\.com|jyotika\.online)$ [NC]
+  RewriteRule ^(.*)$ https://jyotika.shop/$1 [R=301,L]
 
-  # 2. 301 Redirect www.jyotika.online to non-www https://jyotika.online
-  RewriteCond %{HTTP_HOST} ^www\.jyotika\.online$ [NC]
-  RewriteRule ^(.*)$ https://jyotika.online/$1 [R=301,L]
+  # 2. 301 Redirect www.jyotika.shop to non-www https://jyotika.shop
+  RewriteCond %{HTTP_HOST} ^www\.jyotika\.shop$ [NC]
+  RewriteRule ^(.*)$ https://jyotika.shop/$1 [R=301,L]
 
   # 3. Do not rewrite existing physical files or directories
   RewriteCond %{REQUEST_FILENAME} -f [OR]

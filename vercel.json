@@ -5,10 +5,32 @@
       "has": [
         {
           "type": "host",
+          "value": "www.jyotika.shop"
+        }
+      ],
+      "destination": "https://jyotika.shop/:path*",
+      "permanent": true
+    },
+    {
+      "source": "/:path*",
+      "has": [
+        {
+          "type": "host",
           "value": "www.jyotika.online"
         }
       ],
-      "destination": "https://jyotika.online/:path*",
+      "destination": "https://jyotika.shop/:path*",
+      "permanent": true
+    },
+    {
+      "source": "/:path*",
+      "has": [
+        {
+          "type": "host",
+          "value": "jyotika.online"
+        }
+      ],
+      "destination": "https://jyotika.shop/:path*",
       "permanent": true
     },
     {
@@ -19,7 +41,7 @@
           "value": "www.jyotikaspa.com"
         }
       ],
-      "destination": "https://jyotika.online/:path*",
+      "destination": "https://jyotika.shop/:path*",
       "permanent": true
     },
     {
@@ -30,7 +52,7 @@
           "value": "jyotikaspa.com"
         }
       ],
-      "destination": "https://jyotika.online/:path*",
+      "destination": "https://jyotika.shop/:path*",
       "permanent": true
     }
   ],

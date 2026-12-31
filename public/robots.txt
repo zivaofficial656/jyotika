@@ -1,6 +1,6 @@
-# Robots.txt for Jyotika Spa (https://jyotika.online/)
+# Robots.txt for Jyotika Spa (https://jyotika.shop/)
 User-agent: *
 Allow: /
 
 # XML Sitemap
-Sitemap: https://jyotika.online/sitemap.xml
+Sitemap: https://jyotika.shop/sitemap.xml

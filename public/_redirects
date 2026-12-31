@@ -1,7 +1,9 @@
 # 301 Permanent Redirects for Host & Domain Migration
-https://www.jyotika.online/*  https://jyotika.online/:splat  301!
-https://jyotikaspa.com/*      https://jyotika.online/:splat  301!
-https://www.jyotikaspa.com/*  https://jyotika.online/:splat  301!
+https://www.jyotika.shop/*    https://jyotika.shop/:splat  301!
+https://jyotika.online/*      https://jyotika.shop/:splat  301!
+https://www.jyotika.online/*  https://jyotika.shop/:splat  301!
+https://jyotikaspa.com/*      https://jyotika.shop/:splat  301!
+https://www.jyotikaspa.com/*  https://jyotika.shop/:splat  301!
 
 # SPA Client-Side Routing Fallback
 /*    /index.html   200

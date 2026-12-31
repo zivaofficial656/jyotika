@@ -14,8 +14,8 @@
   },
   "contact": {
     "phone": "+91 9203824656",
-    "email": "concierge@jyotika.online",
-    "website": "https://jyotika.online"
+    "email": "concierge@jyotika.shop",
+    "website": "https://jyotika.shop"
   },
   "services": [
     {
@@ -23,42 +23,42 @@
       "slug": "swedish-massage",
       "duration": "60 / 90 mins",
       "category": "Gentle Circulation & Relaxation",
-      "url": "https://jyotika.online/treatments/swedish-massage"
+      "url": "https://jyotika.shop/treatments/swedish-massage"
     },
     {
       "name": "Deep Tissue Massage",
       "slug": "deep-tissue-massage",
       "duration": "60 / 90 mins",
       "category": "Musculoskeletal Tension Release",
-      "url": "https://jyotika.online/treatments/deep-tissue-massage"
+      "url": "https://jyotika.shop/treatments/deep-tissue-massage"
     },
     {
       "name": "Aromatherapy Massage",
       "slug": "aromatherapy-massage",
       "duration": "60 / 90 mins",
       "category": "Sensory Botanical Therapy",
-      "url": "https://jyotika.online/treatments/aromatherapy-massage"
+      "url": "https://jyotika.shop/treatments/aromatherapy-massage"
     },
     {
       "name": "Balinese Massage",
       "slug": "balinese-massage",
       "duration": "60 / 90 mins",
       "category": "Traditional Holistic Bodywork",
-      "url": "https://jyotika.online/treatments/balinese-massage"
+      "url": "https://jyotika.shop/treatments/balinese-massage"
     },
     {
       "name": "Couple Massage Sanctuary",
       "slug": "couple-massage",
       "duration": "90 / 120 mins",
       "category": "Private Dual Suite Journey",
-      "url": "https://jyotika.online/treatments/couple-massage"
+      "url": "https://jyotika.shop/treatments/couple-massage"
     },
     {
       "name": "Head and Shoulder Massage",
       "slug": "head-and-shoulder-massage",
       "duration": "30 / 45 mins",
       "category": "Targeted Upper Body Relief",
-      "url": "https://jyotika.online/treatments/head-and-shoulder-massage"
+      "url": "https://jyotika.shop/treatments/head-and-shoulder-massage"
     }
   ]
 }
