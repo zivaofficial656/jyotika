@@ -1,58 +1,58 @@
 {
   "redirects": [
     {
-      "source": "/:path*",
+      "source": "/(.*)",
       "has": [
         {
           "type": "host",
           "value": "www.jyotika.shop"
         }
       ],
-      "destination": "https://jyotika.shop/:path*",
+      "destination": "https://jyotika.shop/$1",
       "permanent": true
     },
     {
-      "source": "/:path*",
+      "source": "/(.*)",
       "has": [
         {
           "type": "host",
           "value": "www.jyotika.online"
         }
       ],
-      "destination": "https://jyotika.shop/:path*",
+      "destination": "https://jyotika.shop/$1",
       "permanent": true
     },
     {
-      "source": "/:path*",
+      "source": "/(.*)",
       "has": [
         {
           "type": "host",
           "value": "jyotika.online"
         }
       ],
-      "destination": "https://jyotika.shop/:path*",
+      "destination": "https://jyotika.shop/$1",
       "permanent": true
     },
     {
-      "source": "/:path*",
+      "source": "/(.*)",
       "has": [
         {
           "type": "host",
           "value": "www.jyotikaspa.com"
         }
       ],
-      "destination": "https://jyotika.shop/:path*",
+      "destination": "https://jyotika.shop/$1",
       "permanent": true
     },
     {
-      "source": "/:path*",
+      "source": "/(.*)",
       "has": [
         {
           "type": "host",
           "value": "jyotikaspa.com"
         }
       ],
-      "destination": "https://jyotika.shop/:path*",
+      "destination": "https://jyotika.shop/$1",
       "permanent": true
     }
   ],
@@ -116,7 +116,7 @@
   ],
   "rewrites": [
     {
-      "source": "/(.*)",
+      "source": "/((?!assets/).*)",
       "destination": "/index.html"
     }
   ]
